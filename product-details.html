@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vauric - Precision Meets Power</title>
+    <!-- Google Fonts (load early) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Your Custom CSS (should come AFTER Tailwind to override styles) -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="w-full bg-white shadow-sm z-50 relative">
+        <div class="max-w-full mx-auto px-6 lg:px-20 flex items-center justify-between py-4">
+            <div class="flex items-center">
+                <img src="./assets/images/logo/vauric.png" alt="Vauric Logo" class="h-10 object-contain"
+                    onerror="this.outerHTML='<div class=\'text-2xl font-bold text-neutral\'>VAURIC</div>'">
+            </div>
+
+            <nav class="hidden lg:flex items-center space-x-8">
+                <a href="index.html" class="text-primary font-semibold border-b-2 border-primary pb-1">Home</a>
+                <a href="about-us.html" class="text-tertiary hover:text-primary transition">About Us</a>
+                <a href="product.html" class="text-tertiary hover:text-primary transition">Our Products</a>
+                <a href="Industry-Page.html" class="text-tertiary hover:text-primary transition">Industries</a>
+                <a href="Safety-Guide-Page.html" class="text-tertiary hover:text-primary transition">Safety Guide</a>
+                <a href="Contact.html" class="text-tertiary hover:text-primary transition">Contact</a>
+
+                <a href="Contact.html"
+                    class="bg-quaternary text-white px-6 py-2.5 rounded hover:bg-opacity-90 transition font-semibold text-sm">
+                    Get Quote
+                </a>
+            </nav>
+
+            <button id="menu-btn" class="lg:hidden text-gray-800 focus:outline-none">
+                <img src="./assets/images/icons/Menu.svg" alt="Menu" class="h-8 w-8">
+            </button>
+        </div>
+
+        <div id="mobile-menu"
+            class="fixed inset-0 bg-white z-[60] transform translate-x-full transition-transform duration-300 ease-in-out lg:hidden">
+            <div class="p-6">
+                <div class="flex items-center justify-between mb-8">
+                    <img src="./assets/images/logo/vauric.png" alt="Vauric Logo" class="h-10 object-contain">
+                    <button id="close-btn" class="text-gray-500 text-3xl">
+                        <img src="./assets/images/icons/X.svg" alt="">
+                    </button>
+                </div>
+
+                <div class="flex flex-col space-y-2">
+                    <a href="index.html" class="bg-primary/10 text-primary px-4 py-3 rounded-lg font-medium">Home</a>
+
+                    <a href="about-us.html" class="text-tertiary hover:bg-gray-50 px-4 py-3 rounded-lg transition">About
+                        Us</a>
+                    <a href="product.html"
+                        class="text-tertiary hover:bg-gray-50 px-4 py-3 rounded-lg transition">Products</a>
+                    <a href="Industry-Page.html"
+                        class="text-tertiary hover:bg-gray-50 px-4 py-3 rounded-lg transition">Industries</a>
+                    <a href="Safety-Guide-Page.html"
+                        class="text-tertiary hover:bg-gray-50 px-4 py-3 rounded-lg transition">Safety Guide</a>
+                    <a href="Contact.html"
+                        class="text-tertiary hover:bg-gray-50 px-4 py-3 rounded-lg transition">Contact</a>
+
+                    <div class="pt-6">
+                        <a href="Contact.html"
+                            class="block w-full bg-quaternary text-white text-center py-4 rounded-xl font-semibold text-lg">
+                            Get Quote
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="bg-secondary/10 py-5">
+        <div class="max-w-full mx-auto px-6 lg:px-20">
+            <button
+                class="flex items-center gap-2 px-4 py-2  border border-quaternary rounded-lg text-sm font-semibold text-quaternary hover:bg-slate-50 transition-all shadow-sm">
+                <img src="./assets/images/icons/arrow_right_alt.svg" class="scale-x-[-1]" alt="arrow_right_alt"> Back to
+                Product
+            </button>
+        </div>
+    </section>
+
+    <section>
+        <div class="max-w-full mx-auto px-6 lg:px-28 py-6 lg:py-16 grid grid-cols-1 lg:grid-cols-2 items-start">
+
+            <div
+                class="max-w-[544px] bg-white rounded-lg shadow-[0px_10px_30px_rgba(0,0,0,0.08)] border border-secondary/10 p-8 flex items-center justify-center aspect-square">
+                <img src="./assets/images/product/CuttingDisc01.png" alt="Cut off Wheel" class="w-full ">
+            </div>
+
+            <div class="space-y-6 mt-5 mb:mt-0">
+                <div class="flex items-center justify-between">
+                    <h1 class="text-2xl md:text-4xl font-semibold text-secondary">Cut off Wheel</h1>
+                    <span
+                        class="bg-green-50 text-green-600 px-4 py-1.5 rounded-full text-xs font-bold tracking-wide">Grinding</span>
+                </div>
+
+                <div class="space-y-2">
+                    <h3 class="text-xl font-semibold text-secondary mb-3">Product Specifications</h3>
+
+                    <div class="relative border border-secondary/10 rounded-lg overflow-hidden bg-white">
+
+                        <div
+                            class="absolute inset-0 opacity-[0.07] pointer-events-none flex items-center justify-center">
+                            <img src="./assets/images/logo/vauric.png" alt="watermark" class="w-1/2 object-contain">
+                        </div>
+
+                        <div class="relative grid grid-cols-2">
+
+                            <div class="p-4 border-r border-b border-secondary/10 flex items-center gap-3">
+                                <img src="./assets/images/icons/Group.svg" alt="">
+                                <div>
+                                    <p class="text-base font-semibold secondary/90">Diameter:</p>
+                                    <p class="text-base text-secondary/80 font-regular">4" / 100mm</p>
+                                </div>
+                            </div>
+
+                            <div class="p-4 border-b border-secondary/10 flex items-center gap-3">
+                                <img src="./assets/images/icons/fi_927448.svg" alt="">
+                                <div>
+                                    <p class="text-base font-semibold secondary/90">Bore:</p>
+                                    <p class="text-base text-secondary/80 font-regular">16mm</p>
+                                </div>
+                            </div>
+
+                            <div class="p-4 border-r border-b border-secondary/10 flex items-center gap-3">
+                                <img src="./assets/images/icons/fi_4437769.svg" alt="">
+                                <div>
+                                    <p class="text-base font-semibold secondary/90">Color:</p>
+                                    <p class="text-base text-secondary/80 font-regular">Brown</p>
+                                </div>
+                            </div>
+
+                            <div class="p-4 border-b border-secondary/10 flex items-center gap-3">
+                                <img src="./assets/images/icons/Group(1).svg" alt="">
+                                <div>
+                                    <p class="text-base font-semibold secondary/90">Grit:</p>
+                                    <p class="text-base text-secondary/80 font-regular">40, 60, 80, 120</p>
+                                </div>
+                            </div>
+
+                            <div class="p-4 border-r border-secondary/10 flex items-center gap-3">
+                                <img src="./assets/images/icons/fi_11502622.svg" alt="">
+                                <div>
+                                    <p class="text-base font-semibold secondary/90">Max Speed:</p>
+                                    <p class="text-base text-secondary/80 font-regular">15,300 RPM</p>
+                                </div>
+                            </div>
+
+                            <div class="p-4 flex items-center gap-3">
+                                <img src="./assets/images/icons/fi_7441275.svg" alt="">
+                                <div>
+                                    <p class="text-base font-semibold secondary/90">Net Type:</p>
+                                    <p class="text-base text-secondary/80 font-regular">Fiberglass</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <button
+                    class="w-full bg-quaternary hover:bg-quaternary/80 text-white font-bold py-4 rounded-lg flex items-center justify-center gap-3 transition-colors shadow-md">
+                    Enquiry About Product
+                    <img src="./assets/images/icons/Arrow-white.svg" alt="arrow_right_alt">
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="bg-white">
+        <div class="max-w-full mx-auto px-6 lg:px-20 grid grid-cols-1 md:grid-cols-2 gap-8">
+
+            <div class="bg-secondaryLight/10 rounded-[20px] p-8 shadow-sm">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="bg-primary p-3 rounded-xl text-white flex items-center justify-center">
+                        <img src="./assets/images/icons/Icon.svg" alt="">
+                    </div>
+                    <h4 class="text-2xl font-bold text-secondary">Key Advantages</h4>
+                </div>
+
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3 text-sm md:text-base text-neutral font-medium">
+                        <span
+                            class="bg-primary/40 p-1 rounded-full text-primary flex items-center justify-center w-6 h-6 shrink-0">
+                            <img src="./assets/images/icons/check.svg" alt="check">
+                        </span>
+                        Superior stock removal and finishing in one step
+                    </li>
+                    <li class="flex items-center gap-3 text-sm md:text-base text-neutral font-medium">
+                        <span
+                            class="bg-primary/40 p-1 rounded-full text-primary flex items-center justify-center w-6 h-6 shrink-0">
+                            <img src="./assets/images/icons/check.svg" alt="check">
+                        </span>
+                        Longer life than fiber discs
+                    </li>
+                    <li class="flex items-center gap-3 text-sm md:text-base text-neutral font-medium">
+                        <span
+                            class="bg-primary/40 p-1 rounded-full text-primary flex items-center justify-center w-6 h-6 shrink-0">
+                            <img src="./assets/images/icons/check.svg" alt="check">
+                        </span>
+                        Cooler cutting reduces workpiece discoloration
+                    </li>
+                    <li class="flex items-center gap-3 text-sm md:text-base text-neutral font-medium">
+                        <span
+                            class="bg-primary/40 p-1 rounded-full text-primary flex items-center justify-center w-6 h-6 shrink-0">
+                            <img src="./assets/images/icons/check.svg" alt="check">
+                        </span>
+                        Even wear provides consistent finish
+                    </li>
+                    <li class="flex items-center gap-3 text-sm md:text-base text-neutral font-medium">
+                        <span
+                            class="bg-primary/40 p-1 rounded-full text-primary flex items-center justify-center w-6 h-6 shrink-0">
+                            <img src="./assets/images/icons/check.svg" alt="check">
+                        </span>
+                        Less noise and vibration than conventional grinding wheels
+                    </li>
+                </ul>
+            </div>
+
+            <div class="bg-secondaryLight/10 rounded-[20px] p-8 shadow-sm">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="bg-blue-600 p-3 rounded-xl text-white flex items-center justify-center">
+                        <img src="./assets/images/icons/Icon(1).svg" alt="">
+                    </div>
+                    <h4 class="text-2xl font-bold text-secondary">Applications</h4>
+                </div>
+
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3 text-sm md:text-base text-neutral font-medium">
+                        <span
+                            class="bg-blue-100 p-1 rounded-full text-blue-600 flex items-center justify-center w-6 h-6 shrink-0">
+                            <img src="./assets/images/icons/arrow_right_blue.svg" alt="arrow blue">
+                        </span>
+                        Weld blending and surface preparation
+                    </li>
+                    <li class="flex items-center gap-3 text-sm md:text-base text-neutral font-medium">
+                        <span
+                            class="bg-blue-100 p-1 rounded-full text-blue-600 flex items-center justify-center w-6 h-6 shrink-0">
+                            <img src="./assets/images/icons/arrow_right_blue.svg" alt="arrow blue">
+                        </span>
+                        Deburring and edge grinding
+                    </li>
+                    <li class="flex items-center gap-3 text-sm md:text-base text-neutral font-medium">
+                        <span
+                            class="bg-blue-100 p-1 rounded-full text-blue-600 flex items-center justify-center w-6 h-6 shrink-0">
+                            <img src="./assets/images/icons/arrow_right_blue.svg" alt="arrow blue">
+                        </span>
+                        Rust and paint removal
+                    </li>
+                    <li class="flex items-center gap-3 text-sm md:text-base text-neutral font-medium">
+                        <span
+                            class="bg-blue-100 p-1 rounded-full text-blue-600 flex items-center justify-center w-6 h-6 shrink-0">
+                            <img src="./assets/images/icons/arrow_right_blue.svg" alt="arrow blue">
+                        </span>
+                        Metal surface finishing
+                    </li>
+                    <li class="flex items-center gap-3 text-sm md:text-base text-neutral font-medium">
+                        <span
+                            class="bg-blue-100 p-1 rounded-full text-blue-600 flex items-center justify-center w-6 h-6 shrink-0">
+                            <img src="./assets/images/icons/arrow_right_blue.svg" alt="arrow blue">
+                        </span>
+                        Automotive body work
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="max-w-full mx-auto px-6 lg:px-20 py-6 lg:py-20  bg-white font-sans hidden md:block">
+        <h2 class="md:text-4xl text-2xl font-semibold text-secondary mb-8">Related Products</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <div class="border border-gray-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                <div class=" bg-white flex items-center justify-center p-6">
+                    <img src="./assets/images/product/CuttingDisc06.png" alt="Flexible Grinding Wheel"
+                        class="max-h-full object-contain">
+                </div>
+
+                <div class="bg-quaternary/10 p-5 flex justify-between items-end">
+                    <div>
+                        <h3 class="font-bold text-secondary/70 text-lg leading-tight mb-1">Flexible Grinding Wheel</h3>
+                        <p class="text-sm text-secondary/50">4" / 100mm</p>
+                    </div>
+                    <a href="#"
+                        class="text-quaternary font-bold text-sm inline-flex items-center gap-2 group whitespace-nowrap pb-1">
+                        View Details
+                        <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="border border-gray-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                <div class=" bg-white flex items-center justify-center p-6">
+                    <img src="./assets/images/product/CuttingDisc07.png" alt="Grinding Wheel"
+                        class="max-h-full object-contain">
+                </div>
+
+                <div class="bg-quaternary/10 p-5 flex justify-between items-end">
+                    <div>
+                        <h3 class="font-bold text-secondary/70 text-lg leading-tight mb-1">Grinding Wheel</h3>
+                        <p class="text-sm text-secondary/50">4" / 100mm</p>
+                    </div>
+                    <a href="#"
+                        class="text-quaternary font-bold text-sm inline-flex items-center gap-2 group whitespace-nowrap pb-1">
+                        View Details
+                        <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <section class="py-10 lg:py-20 md:hidden block">
+        <div class="slider-container max-w-full mx-auto px-6 lg:px-20">
+
+            <div class="flex flex-col md:flex-row md:items-end w-full justify-between mb-6">
+                <div>
+                    <h2 class="text-2xl lg:text-4xl font-semibold text-secondary mb-3">Related Products</h2>
+                </div>
+            </div>
+
+            <div class="overflow-hidden relative">
+                <div class="productSlider flex transition-transform duration-500">
+                    <div class="w-full sm:w-1/2 lg:w-1/3 xl:w-1/4 flex-shrink-0 px-3">
+                        <div
+                            class="border border-gray-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                            <div class=" bg-white flex items-center justify-center p-6">
+                                <img src="./assets/images/product/CuttingDisc06.png" alt="Flexible Grinding Wheel"
+                                    class="max-h-full object-contain">
+                            </div>
+
+                            <div class="bg-quaternary/10 p-5 flex justify-between items-end">
+                                <div>
+                                    <h3 class="font-bold text-secondary/70 text-lg leading-tight mb-1">Flexible Grinding
+                                        Wheel</h3>
+                                    <p class="text-sm text-secondary/50">4" / 100mm</p>
+                                </div>
+                                <a href="#"
+                                    class="text-quaternary font-bold text-sm inline-flex items-center gap-2 group whitespace-nowrap pb-1">
+                                    View Details
+                                    <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform"
+                                        fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full sm:w-1/2 lg:w-1/3 xl:w-1/4 flex-shrink-0 px-3">
+                        <div
+                            class="border border-gray-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                            <div class=" bg-white flex items-center justify-center p-6">
+                                <img src="./assets/images/product/CuttingDisc07.png" alt="Grinding Wheel"
+                                    class="max-h-full object-contain">
+                            </div>
+
+                            <div class="bg-quaternary/10 p-5 flex justify-between items-end">
+                                <div>
+                                    <h3 class="font-bold text-secondary/70 text-lg leading-tight mb-1">Grinding Wheel
+                                    </h3>
+                                    <p class="text-sm text-secondary/50">4" / 100mm</p>
+                                </div>
+                                <a href="#"
+                                    class="text-quaternary font-bold text-sm inline-flex items-center gap-2 group whitespace-nowrap pb-1">
+                                    View Details
+                                    <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform"
+                                        fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex lg:hidden items-center justify-center mt-4 px-3">
+                <div class="flex gap-2">
+                    <button
+                        class="prodPrev p-3 bg-white border border-gray-200 rounded-full shadow-sm active:bg-gray-100">
+                        <img src="./assets/images/icons/arrow_right_alt.svg" class="w-5 h-5 rotate-180" alt="prev">
+                    </button>
+                    <button
+                        class="prodNext p-3 bg-white border border-gray-200 rounded-full shadow-sm active:bg-gray-100">
+                        <img src="./assets/images/icons/arrow_right_alt.svg" class="w-5 h-5" alt="next">
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="relative w-full py-20 px-6 overflow-hidden flex items-center justify-center min-h-[400px]">
+        <div class="absolute inset-0 z-0">
+            <img src="./assets/images/home/cta-bg.png" alt="Industrial Background" class="w-full h-full object-cover">
+        </div>
+
+        <div class="relative z-10 max-w-5xl w-full text-center">
+            <h2 class="text-3xl md:text-4xl font-semibold text-white mb-3 tracking-tight">
+                Need Bulk Supply?
+            </h2>
+
+            <p class="text-white/80 text-lg md:text-lg max-w-4xl font-regular mx-auto mb-10 leading-relaxed">
+                Get a custom quote for your business requirements. We offer competitive pricing for bulk orders and
+                ongoing supply agreements.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#"
+                    class="w-full sm:w-auto flex items-center justify-center gap-2 bg-primary hover:bg-primary/80 text-quaternary font-bold px-8 py-4 rounded-lg transition-all duration-300 shadow-lg">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                        </path>
+                    </svg>
+                    Request a Quote
+                </a>
+
+                <a href="tel:+"
+                    class="w-full sm:w-auto flex items-center justify-center gap-2 border-2 border-white/60 hover:border-white hover:bg-white/10 text-white font-semibold px-8 py-4 rounded-lg transition-all duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                        </path>
+                    </svg>
+                    Call Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="bg-white pt-16 pb-8 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-8">
+
+                <div class="space-y-6">
+                    <img src="./assets/images/logo/vauric1.png" alt="Vauric Logo" class="h-16">
+                    <p class="text-base font-regular leading-relaxed">
+                        Precision Abrasives for Heavy Industry. Quality products from Power Tech Industrial Solution.
+                    </p>
+                    <div class="flex space-x-3">
+                        <a href="#"
+                            class="w-10 h-10 bg-quaternary/20 flex items-center justify-center rounded-xl text-quaternary hover:bg-quaternary/50 transition"><img
+                                src="./assets/images/icons/facebook.svg" alt="facebook"></a>
+                        <a href="#"
+                            class="w-10 h-10 bg-quaternary/20 flex items-center justify-center rounded-xl text-quaternary hover:bg-quaternary/50 transition"><img
+                                src="./assets/images/icons/Instagram.svg" alt="Instagram"></a>
+                        <a href="#"
+                            class="w-10 h-10 bg-quaternary/20 flex items-center justify-center rounded-xl text-quaternary hover:bg-quaternary/50 transition"><img
+                                src="./assets/images/icons/youtube.svg" alt="youtube"></a>
+                        <a href="#"
+                            class="w-10 h-10 bg-quaternary/20 flex items-center justify-center rounded-xl text-quaternary hover:bg-quaternary/50 transition"><img
+                                src="./assets/images/icons/twitter.svg" alt="twitter"></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-quaternary font-semibold text-lg mb-4">Quick Links</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Home</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">About Us</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Products</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Industries</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Safety Guide</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-quaternary font-semibold text-lg mb-4">Our Products</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Flap Disc</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Cutting Wheels</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Grinding Wheels</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Flexible Grinding
+                                Wheels</a>
+                        </li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Mop Wheels</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-quaternary font-semibold text-lg mb-4">Contact Us</h3>
+                    <div class="space-y-4 text-sm">
+                        <div class="flex items-start space-x-3">
+                            <img src="./assets/images/icons/MapPin.svg" alt="MapPin"></i>
+                            <span class="text-base font-regular">Shed No. 7, Safal-1 Industrial Estate, Kathwada,
+                                Ahmedabad – 382430</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <img src="./assets/images/icons/Phone.svg" alt="Phone">
+                            <span class="text-base font-regular">6351546231 | 9725428867</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <img src="./assets/images/icons/Mail.svg" alt="Mail">
+                            <span class="text-base font-regular">powertechindsolution@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-200 pt-8 text-center text-sm">
+                © 2026 <span class="text-quaternary font-semibold">Power Tech Industrial Solution.</span> All rights
+                reserved.
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/yournumber" target="_blank"
+        class="fixed bottom-6 right-6 z-50 bg-[#2CB742] p-3 rounded-2xl shadow-lg hover:scale-110 transition-transform duration-300">
+        <svg viewBox="0 0 24 24" class="w-10 h-10 fill-white">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+    </a>
+    <!-- footer -->
+
+    <script src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+    <script src="./assets/js/dev-script.js"></script>
+</body>
+
+</html>

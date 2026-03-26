@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vauric - Precision Meets Power</title>
+   <!-- Google Fonts (load early) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Your Custom CSS (should come AFTER Tailwind to override styles) -->
+<link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body >
+
+    <!-- Header -->
+     <header class="w-full bg-white shadow-sm z-50 relative">
+    <div class="max-w-full mx-auto px-6 lg:px-20 flex items-center justify-between py-4">
+        <div class="flex items-center">
+            <img src="./assets/images/logo/vauric.png" alt="Vauric Logo" class="h-10 object-contain"
+                onerror="this.outerHTML='<div class=\'text-2xl font-bold text-neutral\'>VAURIC</div>'">
+        </div>
+
+        <nav class="hidden lg:flex items-center space-x-8">
+            <a href="index.html" class="text-primary font-semibold border-b-2 border-primary pb-1">Home</a>
+            <a href="about-us.html" class="text-tertiary hover:text-primary transition">About Us</a>
+            <a href="product.html" class="text-tertiary hover:text-primary transition">Our Products</a>
+            <a href="Industry-Page.html" class="text-tertiary hover:text-primary transition">Industries</a>
+            <a href="Safety-Guide-Page.html" class="text-tertiary hover:text-primary transition">Safety Guide</a>
+            <a href="Contact.html" class="text-tertiary hover:text-primary transition">Contact</a>
+
+            <a href="Contact.html"
+                class="bg-quaternary text-white px-6 py-2.5 rounded hover:bg-opacity-90 transition font-semibold text-sm">
+                Get Quote
+            </a>
+        </nav>
+
+        <button id="menu-btn" class="lg:hidden text-gray-800 focus:outline-none">
+            <img src="./assets/images/icons/Menu.svg" alt="Menu" class="h-8 w-8">
+        </button>
+    </div>
+
+    <div id="mobile-menu" class="fixed inset-0 bg-white z-[60] transform translate-x-full transition-transform duration-300 ease-in-out lg:hidden">
+        <div class="p-6">
+            <div class="flex items-center justify-between mb-8">
+                <img src="./assets/images/logo/vauric.png" alt="Vauric Logo" class="h-10 object-contain">
+                <button id="close-btn" class="text-gray-500 text-3xl">
+                    <img src="./assets/images/icons/X.svg" alt="">
+                </button>
+            </div>
+
+            <div class="flex flex-col space-y-2">
+                <a href="index.html" class="bg-primary/10 text-primary px-4 py-3 rounded-lg font-medium">Home</a>
+                
+                <a href="about-us.html" class="text-tertiary hover:bg-gray-50 px-4 py-3 rounded-lg transition">About Us</a>
+                <a href="product.html" class="text-tertiary hover:bg-gray-50 px-4 py-3 rounded-lg transition">Products</a>
+                <a href="Industry-Page.html" class="text-tertiary hover:bg-gray-50 px-4 py-3 rounded-lg transition">Industries</a>
+                <a href="Safety-Guide-Page.html" class="text-tertiary hover:bg-gray-50 px-4 py-3 rounded-lg transition">Safety Guide</a>
+                <a href="Contact.html" class="text-tertiary hover:bg-gray-50 px-4 py-3 rounded-lg transition">Contact</a>
+                
+                <div class="pt-6">
+                    <a href="Contact.html"
+                        class="block w-full bg-quaternary text-white text-center py-4 rounded-xl font-semibold text-lg">
+                        Get Quote
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+    <section class="industry-banner md:py-20 py-10 px-6 md:px-20 text-white"
+        style="background-image: url(./assets/images/banner/Contact.png);">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-2xl md:text-5xl font-semibold mb-4 tracking-tight">
+                Get in Touch
+            </h2>
+            <p class="text-lg md:text-xl font-light opacity-90 max-w-2xl">
+                Request a quote, ask about bulk pricing, or get expert advice on the right products for your needs
+            </p>
+        </div>
+    </section>
+
+    <section class="bg-gray-50 py-12 px-4 md:px-12 font-sans text-secondaryLight">
+        <div class="max-w-6xl mx-auto">
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start md:mb-12 mb-6">
+                <div class="lg:col-span-4 space-y-8">
+                    <h2 class="text-3xl font-semibold text-secondary mb-4">Contact Information</h2>
+
+                    <div class="space-y-4">
+                        <div class="flex gap-4">
+                            <div
+                                class="w-12 h-12 bg-primarymidume flex items-center justify-center rounded-lg text-primary shrink-0">
+                                <img src="./assets/images/icons/phone-contect.svg" alt="phone">
+                            </div>
+                            <div>
+                                <p class="font-semibold text-lg text-secondary">Phone</p>
+                                <p class="secondary/50  text-sm">6351546231 | 9725428867</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div
+                                class="w-12 h-12 bg-primarymidume flex items-center justify-center rounded-lg text-primary shrink-0">
+                                <img src="./assets/images/icons/mail-contect.svg" alt="mail-contect ">
+                            </div>
+                            <div>
+                                <p class="font-semibold text-lg text-secondary">Email</p>
+                                <p class="secondary/50  text-sm">powertechindsolution@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div
+                                class="w-12 h-12 bg-primarymidume flex items-center justify-center rounded-lg text-primary shrink-0">
+                                <img src="./assets/images/icons/map.svg" alt="map">
+                            </div>
+                            <div>
+                                <p class="font-semibold text-lg text-secondary">Address</p>
+                                <p class="text-secondary/50 font-regular text-base leading-relaxed">Power Tech Industrial
+                                    Solution<br>Shed
+                                    No. 7, Safal-1 Industrial Estate<br>Kathwada, Ahmedabad<br>Gujarat — 382430</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div
+                                class="w-12 h-12 bg-primarymidume flex items-center justify-center rounded-lg text-primary shrink-0">
+                                <img src="./assets/images/icons/clock.svg" alt="clock">
+                            </div>
+                            <div>
+                                <p class="font-semibold text-lg text-secondary">Business Hours</p>
+                                <p class="text-secondary/50 font-regular text-base leading-relaxed">Monday - Saturday: 9:00
+                                    AM - 6:00 PM Sunday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-primarymidume p-6 rounded-xl border primarymidume">
+                        <h3 class="font-semibold text-lg tex-secondary mb-2">Need Immediate Assistance?</h3>
+                        <p class="text-secondary/50 font-regular text-sm mb-4">Call us directly for urgent inquiries or technical support
+                        </p>
+                        <a href="tel:6351546231"
+                            class="w-full bg-primary hover:bg-primary text-quaternary font-bold py-3 rounded-lg flex items-center justify-center gap-2 shadow-sm transition-all">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                            </svg>
+                            Call Now
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:col-span-8 bg-primaryLight p-8 rounded-2xl border border-gray-100 shadow-sm">
+                    <h2 class="text-xl font-semibold mb-4 text-secondary">Request a Quote / Enquiry Form</h2>
+                    <form class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+                        <div class="space-y-1">
+                            <label class="text-base font-medium text-neutral">Name <span
+                                    class="text-red-500">*</span></label>
+                            <input type="text" placeholder="Your full name"
+                                class="w-full p-3 rounded-lg bg-transparent border border-gray-300 text-base text-secondaryLight outline-none transition-all focus:ring-2 focus:ring-primary focus:border-primary focus:shadow-lg focus:shadow-primary/20">
+                        </div>
+
+                        <div class="space-y-1">
+                            <label class="text-base font-medium text-neutral">Company Name</label>
+                            <input type="text" placeholder="Your company"
+                                class="w-full p-3 rounded-lg bg-transparent border border-gray-300 text-base text-secondaryLight outline-none transition-all focus:ring-2 focus:ring-primary focus:border-primary focus:shadow-lg focus:shadow-primary/20">
+                        </div>
+
+                        <div class="space-y-1">
+                            <label class="text-base font-medium text-neutral">Email <span
+                                    class="text-red-500">*</span></label>
+                            <input type="email" placeholder="your@email.com"
+                                class="w-full p-3 rounded-lg bg-transparent border border-gray-300 text-base text-secondaryLight outline-none transition-all focus:ring-2 focus:ring-primary focus:border-primary focus:shadow-lg focus:shadow-primary/20">
+                        </div>
+
+                        <div class="space-y-1">
+                            <label class="text-base font-medium text-neutral">Phone <span
+                                    class="text-red-500">*</span></label>
+                            <input type="tel" placeholder="Your contact number"
+                                class="w-full p-3 rounded-lg bg-transparent border border-gray-300 text-base text-secondaryLight outline-none transition-all focus:ring-2 focus:ring-primary focus:border-primary focus:shadow-lg focus:shadow-primary/20">
+                        </div>
+
+                        <div class="space-y-1">
+                            <label class="text-base font-medium text-neutral">Product of Interest</label>
+                            <input type="text"
+                                class="w-full p-3 rounded-lg bg-transparent border border-gray-300 text-base text-secondaryLight outline-none transition-all focus:ring-2 focus:ring-primary focus:border-primary focus:shadow-lg focus:shadow-primary/20">
+                        </div>
+
+                        <div class="space-y-1">
+                            <label class="text-base font-medium text-neutral">Industry / Application</label>
+                            <input type="text"
+                                class="w-full p-3 rounded-lg bg-transparent border border-gray-300 text-base text-secondaryLight outline-none transition-all focus:ring-2 focus:ring-primary focus:border-primary focus:shadow-lg focus:shadow-primary/20">
+                        </div>
+
+                        <div class="md:col-span-2 space-y-1">
+                            <label class="text-base font-medium text-neutral">Message / Quantity Requirement <span
+                                    class="text-red-500">*</span></label>
+                            <textarea rows="4" placeholder="Please describe your requirements..."
+                                class="w-full p-3 rounded-lg bg-transparent border border-gray-300 text-base text-secondaryLight outline-none transition-all focus:ring-2 focus:ring-primary focus:border-primary focus:shadow-lg focus:shadow-primary/20"></textarea>
+                        </div>
+
+                        <div class="md:col-span-2">
+                            <button
+                                class="w-full bg-quaternary hover:bg-quaternary/80 text-white font-bold py-3 px-6 rounded-lg flex items-center justify-center gap-2 transition-all hover:shadow-xl active:scale-[0.98]">
+                                Submit Enquiry
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                                </svg>
+                            </button>
+                            <p class="text-center text-sm text-tertiary mt-4">We typically respond to enquiries within
+                                24 business hours</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="bg-gray-50 px-4 md:px-12 font-sans text-secondaryLight">
+        <div class="max-w-7xl mx-auto">
+
+            <div class="rounded-3xl overflow-hidden shadow-lg border-4 border-white h-96 relative">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d117513.87381633642!2d72.5688171!3d23.0124403!3m2!1i1024!2i768!4f13.1!2m1!1sunique%20solution%20ahm!5e0!3m2!1sen!2sin!4v1774503453124!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="bg-white pt-16 pb-8 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-8">
+
+                <div class="space-y-6">
+                    <img src="./assets/images/logo/vauric1.png" alt="Vauric Logo" class="h-16">
+                    <p class="text-base font-regular leading-relaxed">
+                        Precision Abrasives for Heavy Industry. Quality products from Power Tech Industrial Solution.
+                    </p>
+                    <div class="flex space-x-3">
+                        <a href="#"
+                            class="w-10 h-10 bg-quaternary/20 flex items-center justify-center rounded-xl text-quaternary hover:bg-quaternary/50 transition"><img
+                                src="./assets/images/icons/facebook.svg" alt="facebook"></a>
+                        <a href="#"
+                            class="w-10 h-10 bg-quaternary/20 flex items-center justify-center rounded-xl text-quaternary hover:bg-quaternary/50 transition"><img
+                                src="./assets/images/icons/Instagram.svg" alt="Instagram"></a>
+                        <a href="#"
+                            class="w-10 h-10 bg-quaternary/20 flex items-center justify-center rounded-xl text-quaternary hover:bg-quaternary/50 transition"><img
+                                src="./assets/images/icons/youtube.svg" alt="youtube"></a>
+                        <a href="#"
+                            class="w-10 h-10 bg-quaternary/20 flex items-center justify-center rounded-xl text-quaternary hover:bg-quaternary/50 transition"><img
+                                src="./assets/images/icons/twitter.svg" alt="twitter"></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-quaternary font-semibold text-lg mb-4">Quick Links</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Home</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">About Us</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Products</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Industries</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Safety Guide</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-quaternary font-semibold text-lg mb-4">Our Products</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Flap Disc</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Cutting Wheels</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Grinding Wheels</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Flexible Grinding Wheels</a>
+                        </li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Mop Wheels</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-quaternary font-semibold text-lg mb-4">Contact Us</h3>
+                    <div class="space-y-4 text-sm">
+                        <div class="flex items-start space-x-3">
+                            <img src="./assets/images/icons/MapPin.svg" alt="MapPin"></i>
+                            <span class="text-base font-regular">Shed No. 7, Safal-1 Industrial Estate, Kathwada,
+                                Ahmedabad – 382430</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <img src="./assets/images/icons/Phone.svg" alt="Phone">
+                            <span class="text-base font-regular">6351546231 | 9725428867</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <img src="./assets/images/icons/Mail.svg" alt="Mail">
+                            <span class="text-base font-regular">powertechindsolution@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-200 pt-8 text-center text-sm">
+                © 2026 <span class="text-quaternary font-semibold">Power Tech Industrial Solution.</span> All rights
+                reserved.
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/yournumber" target="_blank"
+        class="fixed bottom-6 right-6 z-50 bg-[#2CB742] p-3 rounded-2xl shadow-lg hover:scale-110 transition-transform duration-300">
+        <svg viewBox="0 0 24 24" class="w-10 h-10 fill-white">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+    </a>
+    <!-- footer -->
+
+<script src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+    <script src="./assets/js/dev-script.js"></script>
+</body>
+</html>

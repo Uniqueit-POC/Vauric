@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vauric - Precision Meets Power</title>
+   <!-- Google Fonts (load early) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Your Custom CSS (should come AFTER Tailwind to override styles) -->
+<link rel="stylesheet" href="./assets/css/style.css">  
+</head>
+
+<body >
+
+    <!-- Header -->
+     <header class="w-full bg-white shadow-sm z-50 relative">
+    <div class="max-w-full mx-auto px-6 lg:px-20 flex items-center justify-between py-4">
+        <div class="flex items-center">
+            <img src="./assets/images/logo/vauric.png" alt="Vauric Logo" class="h-10 object-contain"
+                onerror="this.outerHTML='<div class=\'text-2xl font-bold text-neutral\'>VAURIC</div>'">
+        </div>
+
+        <nav class="hidden lg:flex items-center space-x-8">
+            <a href="index.html" class="text-primary font-semibold border-b-2 border-primary pb-1">Home</a>
+            <a href="about-us.html" class="text-tertiary hover:text-primary transition">About Us</a>
+            <a href="product.html" class="text-tertiary hover:text-primary transition">Our Products</a>
+            <a href="Industry-Page.html" class="text-tertiary hover:text-primary transition">Industries</a>
+            <a href="Safety-Guide-Page.html" class="text-tertiary hover:text-primary transition">Safety Guide</a>
+            <a href="Contact.html" class="text-tertiary hover:text-primary transition">Contact</a>
+
+            <a href="Contact.html"
+                class="bg-quaternary text-white px-6 py-2.5 rounded hover:bg-opacity-90 transition font-semibold text-sm">
+                Get Quote
+            </a>
+        </nav>
+
+        <button id="menu-btn" class="lg:hidden text-gray-800 focus:outline-none">
+            <img src="./assets/images/icons/Menu.svg" alt="Menu" class="h-8 w-8">
+        </button>
+    </div>
+
+    <div id="mobile-menu" class="fixed inset-0 bg-white z-[60] transform translate-x-full transition-transform duration-300 ease-in-out lg:hidden">
+        <div class="p-6">
+            <div class="flex items-center justify-between mb-8">
+                <img src="./assets/images/logo/vauric.png" alt="Vauric Logo" class="h-10 object-contain">
+                <button id="close-btn" class="text-gray-500 text-3xl">
+                    <img src="./assets/images/icons/X.svg" alt="">
+                </button>
+            </div>
+
+            <div class="flex flex-col space-y-2">
+                <a href="index.html" class="bg-primary/10 text-primary px-4 py-3 rounded-lg font-medium">Home</a>
+                
+                <a href="about-us.html" class="text-tertiary hover:bg-gray-50 px-4 py-3 rounded-lg transition">About Us</a>
+                <a href="product.html" class="text-tertiary hover:bg-gray-50 px-4 py-3 rounded-lg transition">Products</a>
+                <a href="Industry-Page.html" class="text-tertiary hover:bg-gray-50 px-4 py-3 rounded-lg transition">Industries</a>
+                <a href="Safety-Guide-Page.html" class="text-tertiary hover:bg-gray-50 px-4 py-3 rounded-lg transition">Safety Guide</a>
+                <a href="Contact.html" class="text-tertiary hover:bg-gray-50 px-4 py-3 rounded-lg transition">Contact</a>
+                
+                <div class="pt-6">
+                    <a href="Contact.html"
+                        class="block w-full bg-quaternary text-white text-center py-4 rounded-xl font-semibold text-lg">
+                        Get Quote
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+    <section class="relative overflow-hidden bg-[#E3F1C0] pt-6 md:py-0 px-6 md:px-20">
+        <div class="mx-auto flex max-w-7xl flex-col items-center gap-8 md:flex-row">
+
+            <div class="z-10 flex-1 space-y-4">
+                <h2 class="md:text-3xl text-2xl font-semibold tracking-tight text-neutral md:text-5xl">
+                    Safety Usage Guidelines
+                </h2>
+                <p class="max-w-4xl md:text-xl text-lg font-regular leading-relaxed text-neutral700">
+                    Proper safety equipment and procedures are essential when using abrasive
+                    products. Your safety is our priority.
+                </p>
+            </div>
+
+            <div class="relative flex-shrink-0">
+                <img src="./assets/images/banner/hero.png" alt="Safety Professional"
+                    class="h-auto md:w-64 w-[25rem] object-contain md:w-[450px] -mt-[11%] md:mt-0" />
+            </div>
+
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto py-16 px-6 font-sans bg-white">
+        <div class="text-center md:mb-12 mb-6">
+            <h2 class="md:text-4xl text-2xl font-semibold text-neutral mb-4">Essential Safety Rules</h2>
+            <p class="text-neutral700 text-base font-regular">Follow these critical safety guidelines every time you use
+                VAURIC abrasive
+                products</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <div class="border border-secondaryLight/10 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 bg-primarymidume text-primary rounded-lg flex items-center justify-center mb-6">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z">
+                        </path>
+                    </svg>
+                </div>
+                <h3 class="font-semibold text-secondary text-lg mb-3">Wear Protective Goggles</h3>
+                <p class="text-tertiary font-regular text-sm leading-relaxed">Always use safety glasses or face shields
+                    to protect
+                    your eyes from flying debris, sparks, and particles generated during cutting and grinding
+                    operations.</p>
+            </div>
+
+            <div class="border border-secondaryLight/10 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 bg-primarymidume text-primary rounded-lg flex items-center justify-center mb-6">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z">
+                        </path>
+                    </svg>
+                </div>
+                <h3 class="font-semibold text-secondary text-lg mb-3">Wear Dust Respirator</h3>
+                <p class="text-tertiary font-regular text-sm leading-relaxed">Use appropriate respiratory protection to
+                    prevent
+                    inhalation of dust and harmful particles. Select respirators rated for the specific materials being
+                    worked on.</p>
+            </div>
+
+            <div class="border border-secondaryLight/10 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 bg-primarymidume text-primary rounded-lg flex items-center justify-center mb-6">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M7 11.5V14m0-2.5v-6a1.5 1.5 0 113 0m-3 6a1.5 1.5 0 00-3 0v2a7.5 7.5 0 0015 0v-5a1.5 1.5 0 013 0m-6-3V11m0-5.5v-1a1.5 1.5 0 013 0v1m0 0V11m0-5.5a1.5 1.5 0 013 0v3m0 0V11">
+                        </path>
+                    </svg>
+                </div>
+                <h3 class="font-semibold text-secondary text-lg mb-3">No Barehanded / Hand-Hold Operation</h3>
+                <p class="text-tertiary font-regular text-sm leading-relaxed">Never operate abrasive tools with bare
+                    hands or hold
+                    workpieces by hand. Always secure workpieces properly and use tool handles as designed.</p>
+            </div>
+
+            <div class="border border-secondaryLight/10 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 bg-primarymidume text-primary rounded-lg flex items-center justify-center mb-6">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z">
+                        </path>
+                    </svg>
+                </div>
+                <h3 class="font-semibold text-secondary text-lg mb-3">Wear Ear Protectors</h3>
+                <p class="text-tertiary font-regular text-sm leading-relaxed">Protect your hearing with appropriate ear
+                    protection.
+                    Prolonged exposure to grinding noise can cause permanent hearing damage.</p>
+            </div>
+
+            <div class="border border-secondaryLight/10 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 bg-primarymidume text-primary rounded-lg flex items-center justify-center mb-6">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
+                        </path>
+                    </svg>
+                </div>
+                <h3 class="font-semibold text-secondary text-lg mb-3">Wear Protective Gloves</h3>
+                <p class="text-tertiary font-regular text-sm leading-relaxed">Use heavy-duty work gloves to protect
+                    hands from sharp
+                    edges, heat, and vibration. Ensure gloves fit properly and do not create entanglement hazards.</p>
+            </div>
+
+            <div class="border border-secondaryLight/10 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 bg-primarymidume text-primary rounded-lg flex items-center justify-center mb-6">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12">
+                        </path>
+                    </svg>
+                </div>
+                <h3 class="font-semibold text-secondary text-lg mb-3">No Side Grinding</h3>
+                <p class="text-tertiary font-regular text-sm leading-relaxed">Never use the side of cutting wheels for
+                    grinding
+                    operations. Use only the face of the wheel as intended. Side grinding can cause wheel breakage and
+                    serious injury.</p>
+            </div>
+
+            <div class="border border-secondaryLight/10 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 bg-primarymidume text-primary rounded-lg flex items-center justify-center mb-6">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z">
+                        </path>
+                    </svg>
+                </div>
+                <h3 class="font-semibold text-secondary text-lg mb-3">Observe Safety Recommendations</h3>
+                <p class="text-tertiary font-regular text-sm leading-relaxed">Follow all manufacturer instructions,
+                    tool speed
+                    ratings, and workplace safety protocols. Never exceed the maximum RPM rating marked on the wheel.
+                </p>
+            </div>
+
+            <div class="border border-secondaryLight/10 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 bg-primarymidume text-primary rounded-lg flex items-center justify-center mb-6">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.051.487l-1.46 1.46a2 2 0 00.101 3.013 2 2 0 002.348-.113l1.154-1.154a2 2 0 011.414-.586h2.828a2 2 0 011.414.586l1.154 1.154a2 2 0 002.348.113 2 2 0 00.101-3.013l-1.46-1.46z">
+                        </path>
+                    </svg>
+                </div>
+                <h3 class="font-semibold text-secondary text-lg mb-3">No Wet Grinding</h3>
+                <p class="text-tertiary font-regular text-sm leading-relaxed">Do not use wheels with water or coolants
+                    unless
+                    specifically designed for wet operation. Moisture can weaken the bonding agent and cause wheel
+                    failure.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="bg-secondaryLight/10 py-20 px-4 flex items-center justify-center font-sans">
+        <div class="max-w-7xl w-full">
+
+            <div class="mb-8">
+                <h1 class="md:text-3xl text-2xl md:text-4xl font-semibold text-neutral mb-2">General Safety Guidelines</h1>
+                <p class="text-neutral700 font-regular text-base">Follow these critical safety guidelines every time you
+                    use VAURIC
+                    abrasive products</p>
+            </div>
+
+            <div
+                class="bg-white rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.1)] p-8 md:p-8 flex flex-col lg:flex-row  items-center">
+
+                <div class="w-full lg:w-2/5 flex justify-center relative">
+                    <div class="relative w-full max-w-sm aspect-square  flex items-center justify-center">
+                        <img src="./assets/images/Safety-Guide/image.svg" alt="">
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-3/5">
+                    <ul class="space-y-4">
+
+                        <li class="flex items-start gap-4 group">
+                            <span
+                                class="flex-shrink-0 w-8 h-8 flex items-center justify-center rounded-full bg-quaternary/20 text-quaternary font-bold text-sm">
+                                1
+                            </span>
+                            <p
+                                class="text-secondary/50 text-base font-regular leading-relaxed pt-1 group-hover:text-gray-900 transition-colors">
+                                Inspect all abrasive products before use for cracks, chips, or damage
+                            </p>
+                        </li>
+
+                        <li class="flex items-start gap-4 group">
+                            <span
+                                class="flex-shrink-0 w-8 h-8 flex items-center justify-center rounded-full bg-quaternary/20 text-quaternary font-bold text-sm">
+                                2
+                            </span>
+                            <p
+                                class="text-secondary/50 text-base font-regular leading-relaxed pt-1 group-hover:text-gray-900 transition-colors">
+                                Ensure wheels are properly mounted and secured according to manufacturer specifications
+                            </p>
+                        </li>
+
+                        <li class="flex items-start gap-4 group">
+                            <span
+                                class="flex-shrink-0 w-8 h-8 flex items-center justify-center rounded-full bg-quaternary/20 text-quaternary font-bold text-sm">
+                                3
+                            </span>
+                            <p
+                                class="text-secondary/50 text-base font-regular leading-relaxed pt-1 group-hover:text-gray-900 transition-colors">
+                                Allow tools to reach full operating speed before engaging workpiece
+                            </p>
+                        </li>
+
+                        <li class="flex items-start gap-4 group">
+                            <span
+                                class="flex-shrink-0 w-8 h-8 flex items-center justify-center rounded-full bg-quaternary/20 text-quaternary font-bold text-sm">
+                                4
+                            </span>
+                            <p
+                                class="text-secondary/50 text-base font-regular leading-relaxed pt-1 group-hover:text-gray-900 transition-colors">
+                                Maintain a firm grip on tools at all times during operation
+                            </p>
+                        </li>
+
+                        <li class="flex items-start gap-4 group">
+                            <span
+                                class="flex-shrink-0 w-8 h-8 flex items-center justify-center rounded-full bg-quaternary/20 text-quaternary font-bold text-sm">
+                                5
+                            </span>
+                            <p
+                                class="text-secondary/50 text-base font-regular leading-relaxed pt-1 group-hover:text-gray-900 transition-colors">
+                                Keep work area clean and well-lit to prevent accidents
+                            </p>
+                        </li>
+
+                        <li class="flex items-start gap-4 group">
+                            <span
+                                class="flex-shrink-0 w-8 h-8 flex items-center justify-center rounded-full bg-quaternary/20 text-quaternary font-bold text-sm">
+                                6
+                            </span>
+                            <p
+                                class="text-secondary/50 text-base font-regular leading-relaxed pt-1 group-hover:text-gray-900 transition-colors">
+                                Disconnect power before changing wheels or performing maintenance
+                            </p>
+                        </li>
+
+                        <li class="flex items-start gap-4 group">
+                            <span
+                                class="flex-shrink-0 w-8 h-8 flex items-center justify-center rounded-full bg-quaternary/20 text-quaternary font-bold text-sm">
+                                10
+                            </span>
+                            <p
+                                class="text-secondary/50 text-base font-regular leading-relaxed pt-1 group-hover:text-gray-900 transition-colors">
+                                Use appropriate guards and safety devices provided with equipment
+                            </p>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section
+        class="relative w-full min-h-[400px] flex items-center justify-center bg-cover bg-center font-sans overflow-hidden px-6 py-12"
+        style="background-image: url('./assets/images/Safety-Guide/cta-bg.png');">
+
+        <div class="max-w-5xl w-full text-center md:text-left md:ml-[20%] lg:ml-[35%] z-10">
+
+            <h2 class="text-3xl md:text-4xl font-semibold text-white mb-3 tracking-tight">
+                Questions About Safe Usage?
+            </h2>
+
+            <p class="text-lg md:text-lg font-regular text-white/80 mb-8">
+                Our team is here to help ensure you're using our products safely and effectively
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4">
+
+                <a href="mailto:support@example.com"
+                    class="inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary text-quaternary font-bold py-3 px-8 rounded-lg transition-all shadow-md">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                    Email Us
+                </a>
+
+                <a href="tel:+123456789"
+                    class="inline-flex items-center justify-center gap-2 border border-white/60 hover:border-white hover:bg-white/10 text-white font-medium py-3 px-8 rounded-lg transition-all">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                    </svg>
+                    Call Now
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="bg-white pt-16 pb-8 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-8">
+
+                <div class="space-y-6">
+                    <img src="./assets/images/logo/vauric1.png" alt="Vauric Logo" class="h-16">
+                    <p class="text-base font-regular leading-relaxed">
+                        Precision Abrasives for Heavy Industry. Quality products from Power Tech Industrial Solution.
+                    </p>
+                    <div class="flex space-x-3">
+                        <a href="#"
+                            class="w-10 h-10 bg-quaternary/20 flex items-center justify-center rounded-xl text-quaternary hover:bg-quaternary/50 transition"><img
+                                src="./assets/images/icons/facebook.svg" alt="facebook"></a>
+                        <a href="#"
+                            class="w-10 h-10 bg-quaternary/20 flex items-center justify-center rounded-xl text-quaternary hover:bg-quaternary/50 transition"><img
+                                src="./assets/images/icons/Instagram.svg" alt="Instagram"></a>
+                        <a href="#"
+                            class="w-10 h-10 bg-quaternary/20 flex items-center justify-center rounded-xl text-quaternary hover:bg-quaternary/50 transition"><img
+                                src="./assets/images/icons/youtube.svg" alt="youtube"></a>
+                        <a href="#"
+                            class="w-10 h-10 bg-quaternary/20 flex items-center justify-center rounded-xl text-quaternary hover:bg-quaternary/50 transition"><img
+                                src="./assets/images/icons/twitter.svg" alt="twitter"></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-quaternary font-semibold text-lg mb-4">Quick Links</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Home</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">About Us</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Products</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Industries</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Safety Guide</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-quaternary font-semibold text-lg mb-4">Our Products</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Flap Disc</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Cutting Wheels</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Grinding Wheels</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Flexible Grinding Wheels</a>
+                        </li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Mop Wheels</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-quaternary font-semibold text-lg mb-4">Contact Us</h3>
+                    <div class="space-y-4 text-sm">
+                        <div class="flex items-start space-x-3">
+                            <img src="./assets/images/icons/MapPin.svg" alt="MapPin"></i>
+                            <span class="text-base font-regular">Shed No. 7, Safal-1 Industrial Estate, Kathwada,
+                                Ahmedabad – 382430</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <img src="./assets/images/icons/Phone.svg" alt="Phone">
+                            <span class="text-base font-regular">6351546231 | 9725428867</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <img src="./assets/images/icons/Mail.svg" alt="Mail">
+                            <span class="text-base font-regular">powertechindsolution@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-200 pt-8 text-center text-sm">
+                © 2026 <span class="text-quaternary font-semibold">Power Tech Industrial Solution.</span> All rights
+                reserved.
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/yournumber" target="_blank"
+        class="fixed bottom-6 right-6 z-50 bg-[#2CB742] p-3 rounded-2xl shadow-lg hover:scale-110 transition-transform duration-300">
+        <svg viewBox="0 0 24 24" class="w-10 h-10 fill-white">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+    </a>
+    <!-- footer -->
+
+<script src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+    <script src="./assets/js/dev-script.js"></script>
+</body>
+</html>

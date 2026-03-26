@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vauric - Precision Meets Power</title>
+    <!-- Google Fonts (load early) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Your Custom CSS (should come AFTER Tailwind to override styles) -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+     <header class="w-full bg-white shadow-sm z-50 relative">
+    <div class="max-w-full mx-auto px-6 lg:px-20 flex items-center justify-between py-4">
+        <div class="flex items-center">
+            <img src="./assets/images/logo/vauric.png" alt="Vauric Logo" class="h-10 object-contain"
+                onerror="this.outerHTML='<div class=\'text-2xl font-bold text-neutral\'>VAURIC</div>'">
+        </div>
+
+        <nav class="hidden lg:flex items-center space-x-8">
+            <a href="index.html" class="text-primary font-semibold border-b-2 border-primary pb-1">Home</a>
+            <a href="about-us.html" class="text-tertiary hover:text-primary transition">About Us</a>
+            <a href="product.html" class="text-tertiary hover:text-primary transition">Our Products</a>
+            <a href="Industry-Page.html" class="text-tertiary hover:text-primary transition">Industries</a>
+            <a href="Safety-Guide-Page.html" class="text-tertiary hover:text-primary transition">Safety Guide</a>
+            <a href="Contact.html" class="text-tertiary hover:text-primary transition">Contact</a>
+
+            <a href="Contact.html"
+                class="bg-quaternary text-white px-6 py-2.5 rounded hover:bg-opacity-90 transition font-semibold text-sm">
+                Get Quote
+            </a>
+        </nav>
+
+        <button id="menu-btn" class="lg:hidden text-gray-800 focus:outline-none">
+            <img src="./assets/images/icons/Menu.svg" alt="Menu" class="h-8 w-8">
+        </button>
+    </div>
+
+    <div id="mobile-menu" class="fixed inset-0 bg-white z-[60] transform translate-x-full transition-transform duration-300 ease-in-out lg:hidden">
+        <div class="p-6">
+            <div class="flex items-center justify-between mb-8">
+                <img src="./assets/images/logo/vauric.png" alt="Vauric Logo" class="h-10 object-contain">
+                <button id="close-btn" class="text-gray-500 text-3xl">
+                    <img src="./assets/images/icons/X.svg" alt="">
+                </button>
+            </div>
+
+            <div class="flex flex-col space-y-2">
+                <a href="index.html" class="bg-primary/10 text-primary px-4 py-3 rounded-lg font-medium">Home</a>
+                
+                <a href="about-us.html" class="text-tertiary hover:bg-gray-50 px-4 py-3 rounded-lg transition">About Us</a>
+                <a href="product.html" class="text-tertiary hover:bg-gray-50 px-4 py-3 rounded-lg transition">Products</a>
+                <a href="Industry-Page.html" class="text-tertiary hover:bg-gray-50 px-4 py-3 rounded-lg transition">Industries</a>
+                <a href="Safety-Guide-Page.html" class="text-tertiary hover:bg-gray-50 px-4 py-3 rounded-lg transition">Safety Guide</a>
+                <a href="Contact.html" class="text-tertiary hover:bg-gray-50 px-4 py-3 rounded-lg transition">Contact</a>
+                
+                <div class="pt-6">
+                    <a href="Contact.html"
+                        class="block w-full bg-quaternary text-white text-center py-4 rounded-xl font-semibold text-lg">
+                        Get Quote
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+    <!-- Built With Purpose -->
+    <section class="bg-primarymidume flex items-center justify-center">
+    <div class="max-w-full mx-auto px-6 lg:px-20 py-16 lg:py-14">
+        
+        <div class="flex flex-col md:flex-row justify-between items-center md:items-start gap-8 md:mb-10 mb-6 text-center md:text-left">
+            <div class="md:w-1/2">
+                <h1 class="text-3xl md:text-5xl font-semibold text-secondary mb-3">Built With Purpose</h1>
+                <p class="text-tertiary font-semibold text-lg">
+                    Globally Sourced. Indian Priced. Industry Proven.
+                </p>
+            </div>
+            <div class="md:w-1/2">
+                <p class="text-neutral700 leading-relaxed text-sm md:text-base">
+                    VAURIC didn't come from a boardroom strategy. It came from a real gap in the market — industrial
+                    professionals across India were either paying too much for quality tools or settling for
+                    inconsistent products that slowed their work down.
+                </p>
+            </div>
+        </div>
+
+      <div class="w-full h-[200px] md:h-auto mb-6">
+    <img src="./assets/images/about/intro.png" alt="Industrial Grinding"
+        class="w-full  h-full md:h-auto object-fill md:object-cover rounded-2xl shadow-sm bg-gray-50">
+</div>
+
+        <div class="space-y-4 text-neutral font-regular text-sm md:text-base mb-16 text-center md:text-left">
+            <p>
+                Powertech Industrial Solution was established in October 2024 to change that. By 2025, VAURIC was
+                introduced as our answer — a dedicated abrasive brand that brings globally sourced, precision-grade
+                tools to Indian industry at prices that make sense for businesses of every size.
+            </p>
+            <p>
+                Headquartered in Ahmedabad, we are expanding steadily across India with a simple promise — quality
+                you can trust, pricing you can plan around.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x-0 md:divide-x divide-gray-200">
+            <div class="md:px-4 px-2">
+                <h2 class="text-4xl lg:text-5xl font-semibold text-primary mb-2">4+</h2>
+                <p class="text-neutral700 font-regular text-base">Industries Served</p>
+            </div>
+            <div class="md:px-4 px-2">
+                <h2 class="text-4xl lg:text-5xl font-semibold text-primary mb-2">6</h2>
+                <p class="text-neutral700 font-regular text-base">Product Categories</p>
+            </div>
+            <div class="md:px-4 px-2">
+                <h2 class="text-4xl lg:text-5xl font-semibold text-primary mb-2">100%</h2>
+                <p class="text-neutral700 font-regular text-base">Quality Assured</p>
+            </div>
+            <div class="md:px-4 px-2">
+                <h2 class="text-4xl lg:text-5xl font-semibold text-primary mb-2">24/7</h2>
+                <p class="text-neutral700 font-regular text-base">Support Available</p>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- Built With     Purpose -->
+
+    <!-- our team  -->
+   <section class="bg-white flex items-center justify-center p-6 max-w-full mx-auto px-6 lg:px-20 py-6 lg:py-12">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-y-16 gap-x-12 max-w-5xl w-full place-items-center">
+
+        <div class="relative group w-full max-w-[480px]">
+            <div class="relative w-full aspect-[480/450] flex items-center justify-center">
+
+                <div class="absolute -bottom-[25px] left-0 w-full h-[90%] bg-cover bg-no-repeat bg-center rounded-br-2xl rounded-bl-2xl"
+                    style="background-image: url('./assets/images/about/teambg.svg');">
+                </div>
+
+                <div class="relative w-[85%] h-full bg-white rounded-[20px] shadow-2xl overflow-hidden flex flex-col">
+                    <div class="h-full w-full bg-white flex items-center justify-center shadow-[0_20px_40px_rgba(0,0,0,0.2)]">
+                        <img src="./assets/images/about/RahulSharma.png" alt="Rahul Sharma"
+                            class="w-full h-full object-cover rounded-xl">
+                    </div>
+
+                    <div class="absolute bottom-0 left-0 w-full bg-white/80 backdrop-blur-sm py-5 text-center text-secondary">
+                        <h3 class="text-xl font-semibold tracking-wide">Rahul Sharma</h3>
+                        <p class="text-sm italic font-light opacity-90">Chairman & Non-Executive Director</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="relative group w-full max-w-[480px]">
+            <div class="relative w-full aspect-[480/450] flex items-center justify-center">
+
+                <div class="absolute -bottom-[25px] left-0 w-full h-[90%] bg-cover bg-no-repeat bg-center rounded-br-2xl rounded-bl-2xl"
+                    style="background-image: url('./assets/images/about/teambgr.svg');">
+                </div>
+
+                <div class="relative w-[85%] h-full bg-white rounded-[20px] shadow-2xl overflow-hidden flex flex-col">
+                    <div class="flex-grow bg-white flex items-center justify-center overflow-hidden">
+                        <img src="./assets/images/about/RahulSharma(2).png" alt="Rahul Sharma"
+                            class="w-full h-full object-cover object-top">
+                    </div>
+
+                    <div class="absolute bottom-0 left-0 w-full bg-white/80 backdrop-blur-sm py-5 text-center text-secondary">
+                        <h3 class="text-xl font-semibold tracking-wide">Rahul Sharma</h3>
+                        <p class="text-sm italic font-light opacity-90">Chairman & Non-Executive Director</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+    <!-- our team  -->
+
+    <!-- VAURIC Standard section -->
+    <section class="bg-quaternary py-16 px-6 md:px-12 lg:px-24">
+        <div class="text-center mb-10">
+            <h1 class="text-3xl md:text-4xl font-semibold text-white mb-3">
+                The <span class="text-primary">VAURIC</span> Standard
+            </h1>
+            <p class="text-white/80 text-sm md:text-base font-regular mx-auto">
+                Six principles that define how we work, how we communicate, and what you can always expect from us.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+
+            <div class="bg-white rounded-xl p-8 shadow-lg">
+                <div class="w-16 h-16 bg-primaryLight rounded-full flex items-center justify-center mb-4">
+                    <img src="./assets/images/icons/Reliable.svg" alt="Reliable">
+                </div>
+                <h3 class="text-[20px] font-bold text-secondary mb-2">Reliable</h3>
+                <p class="text-secondary font-regular text-sm leading-relaxed">
+                    Same Quality. Every Order. Every Time. Whether it's your first order or your fiftieth, you'll
+                    receive the same consistent product you trusted from day one.
+                </p>
+            </div>
+
+            <div class="bg-white rounded-xl p-8 shadow-lg">
+                <div class="w-16 h-16 bg-primaryLight rounded-full flex items-center justify-center mb-4">
+                    <img src="./assets/images/icons/Technical.svg" alt="Technical">
+                </div>
+                <h3 class="text-[20px] font-bold text-secondary mb-2">Technical</h3>
+                <p class="text-secondary font-regular text-sm leading-relaxed">
+                    We Speak Your Language RPM ratings, grit specs, bore sizes — we communicate with precision because
+                    our clients make decisions based on real data.
+                </p>
+            </div>
+
+            <div class="bg-white rounded-xl p-8 shadow-lg">
+                <div class="w-16 h-16 bg-primaryLight rounded-full flex items-center justify-center mb-4">
+                    <img src="./assets/images/icons/Efficient.svg" alt="Efficient">
+                </div>
+                <h3 class="text-[20px] font-bold text-secondary mb-2">Efficient</h3>
+                <p class="text-secondary font-regular text-sm leading-relaxed">
+                    Straight to the Point. Always. No jargon, no runaround. You need tools, we help you find the right
+                    ones fast and get them to you without delay.
+                </p>
+            </div>
+
+            <div class="bg-white rounded-xl p-8 shadow-lg">
+                <div class="w-16 h-16 bg-primaryLight rounded-full flex items-center justify-center mb-4">
+                    <img src="./assets/images/icons/Grounded.svg" alt="Grounded">
+                </div>
+                <h3 class="text-[20px] font-bold text-secondary mb-2">Grounded</h3>
+                <p class="text-secondary font-regular text-sm leading-relaxed">
+                    Real Benefits. No Exaggeration.We don't oversell. Every claim we make about our products is backed
+                    by performance — not marketing fluff.
+                </p>
+            </div>
+
+            <div class="bg-white rounded-xl p-8 shadow-lg">
+                <div class="w-16 h-16 bg-primaryLight rounded-full flex items-center justify-center mb-4">
+                    <img src="./assets/images/icons/Bold.svg" alt="Bold">
+                </div>
+                <h3 class="text-[20px] font-bold text-secondary mb-2">Bold</h3>
+                <p class="text-secondary font-regular text-sm leading-relaxed">
+                    We Stand Behind Every Product No vague promises. When we say a disc cuts cleaner and lasts longer —
+                    we mean it, and we'll prove it.
+                </p>
+            </div>
+
+            <div class="bg-white rounded-xl p-8 shadow-lg">
+                <div class="w-16 h-16 bg-primaryLight rounded-full flex items-center justify-center mb-4">
+                    <img src="./assets/images/icons/Customer-Focused.svg" alt="Customer-Focused">
+                </div>
+                <h3 class="text-[20px] font-bold text-secondary mb-2">Customer-Focused</h3>
+                <p class="text-secondary font-regular text-sm leading-relaxed">
+                    Your Problem Is Our Priority We're not just a supplier. We're a partner who understands what's at
+                    stake on your job site or factory floor.
+                </p>
+            </div>
+
+        </div>
+    </section>
+    <!-- VAURIC Standard section -->
+
+    <!-- What Drives Us -->
+    <section class="max-w-full mx-auto px-6 lg:px-20 py-6 lg:py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+            <div class="space-y-6">
+                <div class="space-y-4">
+                    <h2 class="text-3xl md:text-4xl font-semibold text-neutral">What Drives Us</h2>
+                    <p class="text-tertiary text-base font-regualer max-w-xl leading-relaxed">
+                        Behind every VAURIC tool is a clear purpose — quality without compromise, value without
+                        exception.
+                    </p>
+                </div>
+
+                <div class="space-y-6">
+
+                    <div class="flex items-start gap-6">
+                        <div
+                            class="flex-shrink-0 w-[72px] h-[72px] bg-blue-50 rounded-xl flex items-center justify-center border border-blue-100 shadow-sm">
+                            <img src="./assets/images/icons/mission.svg" alt="mission">
+                        </div>
+                        <div>
+                            <span class="text-quaternary text-sm font-medium uppercase tracking-wider">Mission</span>
+                            <h3 class="text-xl font-semibold text-secondary mt-1">Our North Star</h3>
+                            <p class="text-secondary text-base font-regular mt-2 leading-snug">To be the name every
+                                industrial professional in India reaches for, without hesitation.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-6">
+                        <div
+                            class="flex-shrink-0 w-[72px] h-[72px] bg-blue-50 rounded-xl flex items-center justify-center border border-blue-100 shadow-sm">
+                            <img src="./assets/images/icons/vision.svg" alt="vision.svg">
+                        </div>
+                        <div>
+                            <span class="text-quaternary text-sm font-medium uppercase tracking-wider">Vision</span>
+                            <h3 class="text-xl font-semibold text-secondary mt-1">Our Daily Commitment</h3>
+                            <p class="text-secondary text-base font-regular mt-2 leading-snug">Performance-grade
+                                abrasives at prices that work for businesses of every size — consistently, reliably,
+                                every order.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-6">
+                        <div
+                            class="flex-shrink-0 w-[72px] h-[72px] bg-blue-50 rounded-xl flex items-center justify-center border border-blue-100 shadow-sm">
+                            <img src="./assets/images/icons/purpos.svg" alt="purpos.svg">
+                        </div>
+                        <div>
+                            <span class="text-quaternary text-sm font-medium uppercase tracking-wider">Purpose</span>
+                            <h3 class="text-xl font-semibold text-secondary mt-1">Why We Exist</h3>
+                            <p class="text-secondary text-base font-regular mt-2 leading-snug">To bridge the gap between
+                                performance and pricing — making premium abrasive tools accessible to every workshop and
+                                manufacturer across India.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="relative group flex justify-center">
+                <div class="overflow-hidden rounded-xl shadow-2xl max-w-[488px]">
+                    <img src="./assets/images/about/what-drive.png" alt="Industrial worker using saw" class="w-full" />
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- What Drives Us -->
+
+    <!-- Why Choose  -->
+    <section class="max-w-full mx-auto px-6 lg:px-20 py-6 lg:py-10 text-center">
+        <h2 class="text-3xl md:text-4xl font-semibold mb-2 text-secondary">
+            Why Choose <span class="text-primary">Vauric™</span>
+        </h2>
+        <p class="text-tertiary mb-10 text-base font-regular tracking-wide">
+            Delivering excellence through superior quality and service
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
+            <div class="flex flex-col items-center">
+                <div class="w-20 h-20 bg-primaryLight rounded-full flex items-center justify-center mb-6">
+                    <img src="./assets/images/icons/Shield.svg" alt="Shield">
+                </div>
+                <h3 class="font-semibold text-secondary text-xl mb-2">Durability</h3>
+                <p class="text-tertiary font-regular text-base leading-relaxed max-w-full md:max-w-[200px]">
+                    Built to withstand the toughest industrial applications with consistent performance
+                </p>
+            </div>
+
+            <div class="flex flex-col items-center">
+                <div class="w-20 h-20 bg-primaryLight rounded-full flex items-center justify-center mb-6">
+                    <img src="./assets/images/icons/Award.svg" alt="Award.svg">
+                </div>
+                <h3 class="font-semibold text-secondary text-xl mb-2">Precision</h3>
+                <p class="text-tertiary font-regular text-base leading-relaxed max-w-full md:max-w-[200px]">
+                    Engineered for accuracy and quality finishing across all product lines
+                </p>
+            </div>
+
+            <div class="flex flex-col items-center">
+                <div class="w-20 h-20 bg-primaryLight rounded-full flex items-center justify-center mb-6">
+                    <img src="./assets/images/icons/TrendingUp.svg" alt="TrendingUp.svg">
+                </div>
+                <h3 class="font-semibold text-secondary text-xl mb-2">Cost-Effective</h3>
+                <p class="text-tertiary font-regular text-base leading-relaxed max-w-full md:max-w-[200px]">
+                    Longer life and superior performance reduce your total cost of ownership
+                </p>
+            </div>
+
+            <div class="flex flex-col items-center">
+                <div class="w-20 h-20 bg-primaryLight rounded-full flex items-center justify-center mb-6">
+                    <img src="./assets/images/icons/Truck.svg" alt="Truck.svg">
+                </div>
+                <h3 class="font-semibold text-secondary text-xl mb-2">Fast Delivery</h3>
+                <p class="text-tertiary font-regular text-base leading-relaxed max-w-full md:max-w-[200px]">
+                    Reliable supply chain ensures your operations never face downtime
+                </p>
+            </div>
+        </div>
+    </section>
+    <!-- Why Choose  -->
+
+    <!-- Explore Our Product Range -->
+    <section class="relative h-[400px] flex items-center justify-center text-white overflow-hidden">
+        <img src="./assets/images/about/ExploreOurProductRangebg.png" alt="Industrial Background"
+            class="absolute inset-0 w-full h-full object-cover">
+
+        <div class="relative z-20 text-center px-6">
+            <h2 class="text-3xl md:text-4xl font-semibold mb-3">Explore Our Product Range</h2>
+            <p class="text-white/80 text-lg mb-6">
+                Whatever the material, whatever the application — there's a VAURIC tool built exactly for the job.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#"
+                    class="bg-primary text-quaternary px-8 py-3 rounded-lg font-bold flex items-center justify-center gap-2 hover:bg-primary transition">
+                    Find Your Tool
+                    <img src="./assets/images/icons/arrow_right_alt.svg" alt="">
+                </a>
+                <a href="#"
+                    class="border border-white/50 backdrop-blur-sm text-white px-8 py-3 rounded-lg font-bold flex items-center justify-center gap-2 hover:bg-white/10 transition">
+                    Talk to Our Team
+                    <img src="./assets/images/icons/Arrow-white.svg" alt="">
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- Explore Our Product Range -->
+
+    <!-- Industries We Serve -->
+     <section class="hidden md:block">
+        <div class="max-w-full mx-auto px-6 lg:px-20 py-6 lg:py-20">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
+                <div>
+                    <h2 class="text-3xl lg:text-4xl font-semibold text-secondary mb-3">Industries We Serve</h2>
+                    <p class="text-tertiary font-regular max-w-xl text-base">Trusted by professionals across diverse
+                        industrial sectors</p>
+                </div>
+                <a href="#"
+                    class="inline-flex items-center justify-center bg-quaternary text-white px-6 py-3 rounded-md font-medium hover:bg-quaternary/80 transition-colors duration-300 w-fit">
+                    Learn More
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    </svg>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <div class="group relative overflow-hidden rounded-xl shadow-lg aspect-[4/5] cursor-pointer">
+                    <img src="./assets/images/home/Construction.png" alt="Construction"
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+
+                    <div
+                        class="absolute bottom-0 left-0 right-0 bg-quaternary/40 backdrop-blur-sm p-4 text-white transition-all duration-300">
+
+                        <div class="flex justify-between items-start ">
+                            <span class="font-semibold text-xl tracking-wide">Construction</span>
+
+                            <div class="relative h-6 w-6 shrink-0 ml-4 mt-1">
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                    class="h-5 w-5 absolute top-0 right-0 transition-opacity duration-300 group-hover:opacity-0"
+                                    fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M7 17L17 7M17 7H7M17 7v10" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                    class="h-5 w-5 absolute top-0 right-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                                    fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <p
+                            class="text-sm text-gray-200/90 leading-relaxed font-normal max-h-0 opacity-0 transition-all duration-300 group-hover:max-h-96 group-hover:opacity-100 group-hover:mt-3">
+                            Heavy-duty solutions for structural steel, rebar cutting, and surface preparation
+                        </p>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-xl shadow-lg aspect-[4/5] cursor-pointer">
+                    <img src="./assets/images/home/Automotive.png" alt="Automotive"
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+                    <div
+                        class="absolute bottom-0 left-0 right-0 bg-quaternary/40 backdrop-blur-sm p-4 text-white transition-all duration-300">
+                        <div class="flex justify-between items-start ">
+                            <span class="font-semibold text-xl tracking-wide">Automotive</span>
+                            <div class="relative h-6 w-6 shrink-0 ml-4 mt-1">
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                    class="h-5 w-5 absolute top-0 right-0 transition-opacity duration-300 group-hover:opacity-0"
+                                    fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M7 17L17 7M17 7H7M17 7v10" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                    class="h-5 w-5 absolute top-0 right-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                                    fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                                </svg>
+                            </div>
+                        </div>
+                        <p
+                            class="text-sm text-gray-200/90 leading-relaxed font-normal max-h-0 opacity-0 transition-all duration-300 group-hover:max-h-96 group-hover:opacity-100 group-hover:mt-3">
+                            Precision cutting and grinding for components, body panels, and assembly lines.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-xl shadow-lg aspect-[4/5] cursor-pointer">
+                    <img src="./assets/images/home/Shipbuilding.png" alt="Shipbuilding"
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+                    <div
+                        class="absolute bottom-0 left-0 right-0 bg-quaternary/40 backdrop-blur-sm p-4 text-white transition-all duration-300">
+                        <div class="flex justify-between items-start ">
+                            <span class="font-semibold text-xl tracking-wide">Shipbuilding</span>
+                            <div class="relative h-6 w-6 shrink-0 ml-4 mt-1">
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                    class="h-5 w-5 absolute top-0 right-0 transition-opacity duration-300 group-hover:opacity-0"
+                                    fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M7 17L17 7M17 7H7M17 7v10" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                    class="h-5 w-5 absolute top-0 right-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                                    fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                                </svg>
+                            </div>
+                        </div>
+                        <p
+                            class="text-sm text-gray-200/90 leading-relaxed font-normal max-h-0 opacity-0 transition-all duration-300 group-hover:max-h-96 group-hover:opacity-100 group-hover:mt-3">
+                            Specialized abrasives for heavy plate fabrication, hull maintenance, and coating removal.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-xl shadow-lg aspect-[4/5] cursor-pointer">
+                    <img src="./assets/images/home/MetalFabrication.png" alt="Metal Fabrication"
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+                    <div
+                        class="absolute bottom-0 left-0 right-0 bg-quaternary/40 backdrop-blur-sm p-4 text-white transition-all duration-300">
+                        <div class="flex justify-between items-start ">
+                            <span class="font-semibold text-xl tracking-wide">Metal Fabrication</span>
+                            <div class="relative h-6 w-6 shrink-0 ml-4 mt-1">
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                    class="h-5 w-5 absolute top-0 right-0 transition-opacity duration-300 group-hover:opacity-0"
+                                    fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M7 17L17 7M17 7H7M17 7v10" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                    class="h-5 w-5 absolute top-0 right-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                                    fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                                </svg>
+                            </div>
+                        </div>
+                        <p
+                            class="text-sm text-gray-200/90 leading-relaxed font-normal max-h-0 opacity-0 transition-all duration-300 group-hover:max-h-96 group-hover:opacity-100 group-hover:mt-3">
+                            Versatile solutions for custom welding, bending, and finishing across all metal types.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- mobiel view slider view -->
+    <section class="py-10 lg:py-20 md:hidden block">
+        <div class="slider-container max-w-full mx-auto px-6 lg:px-20">
+
+            <div class="flex flex-col md:flex-row md:items-end w-full justify-between mb-12">
+                <div>
+                    <h2 class="text-2xl lg:text-4xl font-semibold text-secondary mb-3">Industries We Serve</h2>
+                    <p class="text-tertiary font-regular max-w-xl text-base">Trusted by professionals across diverse
+                        industrial sectors</p>
+                </div>
+                <div class="mt-6 md:mt-0 md:block hidden">
+                    <a href="#"
+                        class="inline-flex items-center gap-2 bg-quaternary text-white px-6 py-2.5 rounded font-semibold hover:bg-opacity-90 transition">
+                        View All Products
+                        <img src="./assets/images/icons/Arrow-white.svg" alt="arrow">
+                    </a>
+                </div>
+            </div>
+
+            <div class="overflow-hidden relative">
+                <div class="productSlider flex transition-transform duration-500">
+                    <div class="w-full sm:w-1/2 lg:w-1/3 xl:w-1/4 flex-shrink-0 px-3">
+                        <div class="group relative overflow-hidden rounded-xl shadow-lg aspect-[4/5] cursor-pointer">
+                            <img src="./assets/images/home/Construction.png" alt="Construction"
+                                class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+
+                            <div
+                                class="absolute bottom-0 left-0 right-0 bg-quaternary/40 backdrop-blur-sm p-4 text-white transition-all duration-300">
+
+                                <div class="flex justify-between items-start ">
+                                    <span class="font-semibold text-xl tracking-wide">Construction</span>
+
+                                    <div class="relative h-6 w-6 shrink-0 ml-4 mt-1">
+                                        <svg xmlns="http://www.w3.org/2000/svg"
+                                            class="h-5 w-5 absolute top-0 right-0 transition-opacity duration-300 group-hover:opacity-0"
+                                            fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M7 17L17 7M17 7H7M17 7v10" />
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg"
+                                            class="h-5 w-5 absolute top-0 right-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                                            fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                                        </svg>
+                                    </div>
+                                </div>
+
+                                <p
+                                    class="text-sm text-gray-200/90 leading-relaxed font-normal max-h-0 opacity-0 transition-all duration-300 group-hover:max-h-96 group-hover:opacity-100 group-hover:mt-3">
+                                    Heavy-duty solutions for structural steel, rebar cutting, and surface preparation
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full sm:w-1/2 lg:w-1/3 xl:w-1/4 flex-shrink-0 px-3">
+                        <div class="group relative overflow-hidden rounded-xl shadow-lg aspect-[4/5] cursor-pointer">
+                            <img src="./assets/images/home/Automotive.png" alt="Automotive"
+                                class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+                            <div
+                                class="absolute bottom-0 left-0 right-0 bg-quaternary/40 backdrop-blur-sm p-4 text-white transition-all duration-300">
+                                <div class="flex justify-between items-start ">
+                                    <span class="font-semibold text-xl tracking-wide">Automotive</span>
+                                    <div class="relative h-6 w-6 shrink-0 ml-4 mt-1">
+                                        <svg xmlns="http://www.w3.org/2000/svg"
+                                            class="h-5 w-5 absolute top-0 right-0 transition-opacity duration-300 group-hover:opacity-0"
+                                            fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M7 17L17 7M17 7H7M17 7v10" />
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg"
+                                            class="h-5 w-5 absolute top-0 right-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                                            fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <p
+                                    class="text-sm text-gray-200/90 leading-relaxed font-normal max-h-0 opacity-0 transition-all duration-300 group-hover:max-h-96 group-hover:opacity-100 group-hover:mt-3">
+                                    Precision cutting and grinding for components, body panels, and assembly lines.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full sm:w-1/2 lg:w-1/3 xl:w-1/4 flex-shrink-0 px-3">
+                        <div class="group relative overflow-hidden rounded-xl shadow-lg aspect-[4/5] cursor-pointer">
+                            <img src="./assets/images/home/Shipbuilding.png" alt="Shipbuilding"
+                                class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+                            <div
+                                class="absolute bottom-0 left-0 right-0 bg-quaternary/40 backdrop-blur-sm p-4 text-white transition-all duration-300">
+                                <div class="flex justify-between items-start ">
+                                    <span class="font-semibold text-xl tracking-wide">Shipbuilding</span>
+                                    <div class="relative h-6 w-6 shrink-0 ml-4 mt-1">
+                                        <svg xmlns="http://www.w3.org/2000/svg"
+                                            class="h-5 w-5 absolute top-0 right-0 transition-opacity duration-300 group-hover:opacity-0"
+                                            fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M7 17L17 7M17 7H7M17 7v10" />
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg"
+                                            class="h-5 w-5 absolute top-0 right-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                                            fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <p
+                                    class="text-sm text-gray-200/90 leading-relaxed font-normal max-h-0 opacity-0 transition-all duration-300 group-hover:max-h-96 group-hover:opacity-100 group-hover:mt-3">
+                                    Specialized abrasives for heavy plate fabrication, hull maintenance, and coating
+                                    removal.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full sm:w-1/2 lg:w-1/3 xl:w-1/4 flex-shrink-0 px-3">
+                        <div class="group relative overflow-hidden rounded-xl shadow-lg aspect-[4/5] cursor-pointer">
+                            <img src="./assets/images/home/MetalFabrication.png" alt="Metal Fabrication"
+                                class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+                            <div
+                                class="absolute bottom-0 left-0 right-0 bg-quaternary/40 backdrop-blur-sm p-4 text-white transition-all duration-300">
+                                <div class="flex justify-between items-start ">
+                                    <span class="font-semibold text-xl tracking-wide">Metal Fabrication</span>
+                                    <div class="relative h-6 w-6 shrink-0 ml-4 mt-1">
+                                        <svg xmlns="http://www.w3.org/2000/svg"
+                                            class="h-5 w-5 absolute top-0 right-0 transition-opacity duration-300 group-hover:opacity-0"
+                                            fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M7 17L17 7M17 7H7M17 7v10" />
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg"
+                                            class="h-5 w-5 absolute top-0 right-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                                            fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <p
+                                    class="text-sm text-gray-200/90 leading-relaxed font-normal max-h-0 opacity-0 transition-all duration-300 group-hover:max-h-96 group-hover:opacity-100 group-hover:mt-3">
+                                    Versatile solutions for custom welding, bending, and finishing across all metal
+                                    types.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex lg:hidden items-center justify-between mt-8 px-3">
+                <a href="#" class="inline-flex items-center justify-center bg-quaternary text-white px-6 py-3 rounded-md font-medium hover:bg-quaternary/80 transition-colors duration-300 w-fit">
+                    Learn More
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                    </svg>
+                </a>
+                <div class="flex gap-2">
+                    <button
+                        class="prodPrev p-3 bg-white border border-gray-200 rounded-full shadow-sm active:bg-gray-100">
+                        <img src="./assets/images/icons/arrow_right_alt.svg" class="w-5 h-5 rotate-180" alt="prev">
+                    </button>
+                    <button
+                        class="prodNext p-3 bg-white border border-gray-200 rounded-full shadow-sm active:bg-gray-100">
+                        <img src="./assets/images/icons/arrow_right_alt.svg" class="w-5 h-5" alt="next">
+                    </button>
+                </div>
+            </div>
+
+            <div class="dotsContainer hidden lg:flex justify-center mt-10 gap-2"></div>
+        </div>
+    </section>
+    <!-- Industries We Serve -->
+
+    <!-- Distributed by Power Tech Industrial Solution -->
+    <section class="flex items-center justify-center"
+        style="background-image: url(./assets/images/about/DistributedbyPowerbg.png);">
+        <div class="max-w-8xl mx-auto py-6 lg:py-14 text-center">
+            <h2 class="text-2xl md:text-4xl font-semibold text-black mb-2">
+                Distributed by Power Tech Industrial Solution
+            </h2>
+            <p class="text-neutral700 font-regular text-sm md:text-base mb-10">
+                Your reliable partner for industrial abrasives and supplies in Gujarat and beyond
+            </p>
+
+            <div
+                class="bg-primarymidume backdrop-blur-sm rounded-xl p-8 md:p-12 shadow-sm border border-white/20 text-left m-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pb-4 border-b border-gray-300/50">
+
+                    <div>
+                        <h3 class="text-quaternary font-semibold text-lg mb-3">Company Details</h3>
+                        <div class="space-y-2  text-sm md:text-base text-neutral">
+                            <p><span 5lass="font-regular text-neutral">Company:</span> Power Tech Industrial Solution
+                            </p>
+                            <p><span 5lass="font-regular text-neutral">Phone:</span> 6351546231 | 9725428867</p>
+                            <p><span 5lass="font-regular text-neutral">Email:</span> powertechindsolution@gmail.com
+                            </p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-quaternary font-semibold text-lg mb-3">Our Location</h3>
+                        <div class="text-sm md:text-base text-gray-700 leading-relaxed">
+                            <p>Shed No. 7, Safal-1 Industrial Estate</p>
+                            <p>Kathwada, Ahmedabad</p>
+                            <p>Gujarat – 382430</p>
+                            <p>India</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-4 text-center">
+                    <p class="text-neutral700 text-base font-regular italic mb-6">Ready to discuss your abrasive
+                        requirements?</p>
+
+                    <a href="mailto:powertechindsolution@gmail.com"
+                        class="inline-flex items-center justify-center bg-primary hover:bg-primary/80 text-quaternary font-bold py-3 px-8 rounded-lg transition-colors duration-300 group">
+                        Contact Us Today
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                            class="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none"
+                            viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Distributed by Power Tech Industrial Solution -->
+
+    <!-- footer -->
+    <footer class="bg-white pt-16 pb-8 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-8">
+
+                <div class="space-y-6">
+                    <img src="./assets/images/logo/vauric1.png" alt="Vauric Logo" class="h-16">
+                    <p class="text-base font-regular leading-relaxed">
+                        Precision Abrasives for Heavy Industry. Quality products from Power Tech Industrial Solution.
+                    </p>
+                    <div class="flex space-x-3">
+                        <a href="#"
+                            class="w-10 h-10 bg-quaternary/20 flex items-center justify-center rounded-xl text-quaternary hover:bg-quaternary/50 transition"><img
+                                src="./assets/images/icons/facebook.svg" alt="facebook"></a>
+                        <a href="#"
+                            class="w-10 h-10 bg-quaternary/20 flex items-center justify-center rounded-xl text-quaternary hover:bg-quaternary/50 transition"><img
+                                src="./assets/images/icons/Instagram.svg" alt="Instagram"></a>
+                        <a href="#"
+                            class="w-10 h-10 bg-quaternary/20 flex items-center justify-center rounded-xl text-quaternary hover:bg-quaternary/50 transition"><img
+                                src="./assets/images/icons/youtube.svg" alt="youtube"></a>
+                        <a href="#"
+                            class="w-10 h-10 bg-quaternary/20 flex items-center justify-center rounded-xl text-quaternary hover:bg-quaternary/50 transition"><img
+                                src="./assets/images/icons/twitter.svg" alt="twitter"></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-quaternary font-semibold text-lg mb-4">Quick Links</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Home</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">About Us</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Products</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Industries</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Safety Guide</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-quaternary font-semibold text-lg mb-4">Our Products</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Flap Disc</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Cutting Wheels</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Grinding Wheels</a></li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Flexible Grinding
+                                Wheels</a>
+                        </li>
+                        <li><a href="#" class="text-base font-regular hover:text-quaternary">Mop Wheels</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-quaternary font-semibold text-lg mb-4">Contact Us</h3>
+                    <div class="space-y-4 text-sm">
+                        <div class="flex items-start space-x-3">
+                            <img src="./assets/images/icons/MapPin.svg" alt="MapPin"></i>
+                            <span class="text-base font-regular">Shed No. 7, Safal-1 Industrial Estate, Kathwada,
+                                Ahmedabad – 382430</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <img src="./assets/images/icons/Phone.svg" alt="Phone">
+                            <span class="text-base font-regular">6351546231 | 9725428867</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <img src="./assets/images/icons/Mail.svg" alt="Mail">
+                            <span class="text-base font-regular">powertechindsolution@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-200 pt-8 text-center text-sm">
+                © 2026 <span class="text-quaternary font-semibold">Power Tech Industrial Solution.</span> All rights
+                reserved.
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/yournumber" target="_blank"
+        class="fixed bottom-6 right-6 z-50 bg-[#2CB742] p-3 rounded-2xl shadow-lg hover:scale-110 transition-transform duration-300">
+        <svg viewBox="0 0 24 24" class="w-10 h-10 fill-white">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+    </a>
+    <!-- footer -->
+
+    <script src="./assets/js/dev-script.js"></script>
+    <script src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+</body>
+
+</html>
